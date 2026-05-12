@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taistele hunajamäyrää vastaan!</title>
+    <link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+    
+    <div class="game-container1">
+        <h1>Tervetuloa!</h1>
+        <p>Anna, mihin pisteeseen asti pelaatte.</p>
+        <input type="number" id="win" min="6" placeholder="Pisteet">
+        
+        <p>1. pelaajan nimi</p> 
+        <input type="text" id="nameInput1" placeholder="Pelaaja 1" style="width: 150px; padding: 5px;">
+        <p>2. pelaajan nimi</p> 
+        <input type="text" id="nameInput2" placeholder="Pelaaja 2" style="width: 150px; padding: 5px;">
+        <br><br>
+      
+        <button onclick="saveNamesAndGo()" class="btn">Pelaa</button>
+        <button onclick="saveNamesAndGo2()" class="btn">Pelata kahdella nopalla.</button>
+
+    </div>
+
+    <script src="JS.js"></script>
+    <script>
+    function saveNamesAndGo2() {
+        const n1 = document.getElementById('nameInput1').value || "Pelaaja 1";
+        const n2 = document.getElementById('nameInput2').value || "Pelaaja 2";
+        const w1 = document.getElementById('win').value;
+
+
+        const winLimit = (w1 && w1 > 0) ? w1 : 50;
+
+        localStorage.setItem('p1_name', n1);
+        localStorage.setItem('p2_name', n2);
+        localStorage.setItem('win_score', winLimit); 
+        
+        window.location.href = "game2.html";
+    }
+    function saveNamesAndGo() {
+        const n1 = document.getElementById('nameInput1').value || "Pelaaja 1";
+        const n2 = document.getElementById('nameInput2').value || "Pelaaja 2";
+        const w1 = document.getElementById('win').value;
+
+
+        const winLimit = (w1 && w1 > 0) ? w1 : 50;
+
+        localStorage.setItem('p1_name', n1);
+        localStorage.setItem('p2_name', n2);
+        localStorage.setItem('win_score', winLimit); 
+        
+        window.location.href = "game.html";
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taistele hunajamäyrää vastaan!</title>
+    <link rel="stylesheet" href="CSS.css">
+</head>
+<body>
+    
+    <div class="game-container">
+        <span id="name1">Player 1</span>
+        <h1></h1>
+        <div class="counter">Tulos: <span id="score1">0</span></div>
+    </div>
+
+    <div class="game-container">
+        <span id="name2">Player 2</span>
+        <h1></h1>
+        <div class="counter">Tulos: <span id="score2">0</span></div>
+    </div>
+
+    <div class="game-container1">
+        <h1>Pelaaja, heitä noppaa.</h1>
+        <div class="counter">Heitto: <span id="score">0</span></div>
+        <div class="counter"> <span id="kuka">0</span></div>
+
+        <img onclick="play()" src="pictures/1.png" id="start" class="badger badger-small">
+        
+        <p id="message"></p>
+
+        <h1></h1>
+
+        <button onclick="nextplay()" class="btn">Stop</button> 
+    </div>
+
+    <script src="JS.js"></script>
+</body>
+</html>
